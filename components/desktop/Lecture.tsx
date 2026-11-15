@@ -202,7 +202,7 @@ export default function DesktopLecture() {
           onContentSizeChange={(_w, h) => { contentHRef.current = h; updateMaxY(); }}
           onLayout={e => { viewHRef.current = e.nativeEvent.layout.height; updateMaxY(); }}
         >
-          <View style={{ width: '100%', maxWidth: focusMode ? 820 : 780, alignSelf: 'center', paddingHorizontal: 40, paddingTop: focusMode ? 56 : 30 }}>
+          <View style={{ width: '100%', alignSelf: 'center', paddingHorizontal: 40, paddingTop: focusMode ? 56 : 30 }}>
             {!focusMode ? (
               <div style={{ marginBottom: 26, paddingBottom: 20, borderBottom: `1px solid ${accent}40` }}>
                 <span className="pv-badge" style={{ color: accent, background: accent + '20', border: `1px solid ${accent}55`, fontSize: 11 * fontScale }}>{meta.label}</span>
